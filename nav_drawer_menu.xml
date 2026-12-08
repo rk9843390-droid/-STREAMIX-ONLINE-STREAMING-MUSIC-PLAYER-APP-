@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_drawer_home"
+        android:icon="@drawable/ic_home"
+        android:title="Home (Local)" />
+    <item
+        android:id="@+id/nav_drawer_profile"
+        android:icon="@drawable/ic_library"
+        android:title="User Profile / Login" />
+    <item
+        android:id="@+id/nav_drawer_playlists"
+        android:icon="@drawable/ic_library"
+        android:title="Playlists" />
+    <item
+        android:id="@+id/nav_drawer_settings"
+        android:icon="@drawable/ic_settings"
+        android:title="Settings" />
+</menu>
