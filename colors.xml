@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="colorPrimary">#008577</color>
+    <color name="colorPrimaryDark">#00574B</color>
+    <color name="colorAccent">#D81B60</color>
+    
+    <!-- AMOLED Black Theme Colors -->
+    <color name="amoled_black">#000000</color>
+    <color name="player_background">#000000</color>
+</resources>

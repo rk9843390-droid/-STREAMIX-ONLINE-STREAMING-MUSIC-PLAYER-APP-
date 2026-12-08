@@ -1,0 +1,36 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme supporting DayNight mode -->
+    <style name="Theme.Streamix" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <!-- Primary Brand Colors -->
+        <item name="colorPrimary">#E91E63</item>
+        <item name="colorPrimaryVariant">#C2185B</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        
+        <!-- Window background -->
+        <item name="android:windowBackground">@color/amoled_black</item>
+        <item name="android:windowTranslucentStatus">true</item>
+        
+        <!-- 💡 Status bar ko pitch black aur icons ko white set karein -->
+        <item name="android:statusBarColor">@color/amoled_black</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+
+    <style name="AppTheme" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">#E91E63</item>
+        <item name="colorPrimaryVariant">#C2185B</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        
+        <item name="android:windowBackground">@color/amoled_black</item>
+        <item name="android:windowTranslucentStatus">true</item>
+        
+        <!-- 💡 Yahan bhi status bar black aur light icons false (white icons ke liye) -->
+        <item name="android:statusBarColor">@color/amoled_black</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+
+    <!-- Album Art ke rounded corners ke liye style -->
+    <style name="ShapeAppearanceOverlay.App.CornerSize12Percent" parent="">
+        <item name="cornerSize">12%</item>
+    </style>
+	
+</resources>
